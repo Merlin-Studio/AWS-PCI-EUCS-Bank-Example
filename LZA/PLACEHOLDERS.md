@@ -19,6 +19,14 @@ AWS account ID (12 digits). Replace with the actual account number created by AW
 | `PLACEHOLDER_ACCOUNT_ID_LogArchive` | `aws-lza/kms/central-logs-key-policy.json` |
 | `PLACEHOLDER_ACCOUNT_ID_Management` | `aws-lza/iam-config.yaml`, `aws-lza/kms/central-logs-key-policy.json` |
 
+## CLOUDHSM_KEY_STORE_ID
+
+AWS KMS Custom Key Store ID (cks-xxxxxxxx) backed by an AWS CloudHSM cluster. Required for HSM-backed CMKs (FIPS 140-2 Level 3) when the wizard's 'Use HSM-backed KMS keys' toggle (or per-key `hsm: true`) is set — FedRAMP High / EUCS High territory. Pre-deploy steps: create a CloudHSM cluster (2 HSMs for HA), create a custom key store linked to it, and connect the store. Then replace this token with the resulting Custom Key Store ID. See https://docs.aws.amazon.com/kms/latest/developerguide/create-cmk-keystore.html
+
+| Token | Files |
+|---|---|
+| `PLACEHOLDER_CLOUDHSM_KEY_STORE_ID` | `aws-lza/security-config.yaml`, `HSM_SETUP.md` |
+
 ## EMAIL
 
 Operator-owned email address. AWS Organizations requires a globally-unique email per account; replace with a real mailbox you control.
