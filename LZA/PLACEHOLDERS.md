@@ -15,9 +15,8 @@ AWS account ID (12 digits). Replace with the actual account number created by AW
 
 | Token | Files |
 |---|---|
-| `PLACEHOLDER_ACCOUNT_ID_Audit` | `aws-lza/iam-config.yaml` |
 | `PLACEHOLDER_ACCOUNT_ID_LogArchive` | `aws-lza/kms/central-logs-key-policy.json` |
-| `PLACEHOLDER_ACCOUNT_ID_Management` | `aws-lza/iam-config.yaml`, `aws-lza/kms/central-logs-key-policy.json` |
+| `PLACEHOLDER_ACCOUNT_ID_Management` | `aws-lza/kms/central-logs-key-policy.json` |
 
 ## CLOUDHSM_KEY_STORE_ID
 
@@ -60,4 +59,4 @@ Path to the CloudFormation template the Service Catalog product uses. Paired wit
 
 | Token | Files |
 |---|---|
-| `PLACEHOLDER_PRODUCT_TEMPLATE_approved_vpc_templates` | `aws-lza/customizations-config.yaml` |
+| `PLACEHOLDER_PRODUCT_TEMPLATE_approved_vpc_templates` | `aws-lza/service-catalog/approved-vpc-templates/placeholder/v0.0.1.yaml` |
